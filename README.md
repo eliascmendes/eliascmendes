@@ -1,62 +1,51 @@
-<p align="left">My name is Elias and I'm a backend developer.</p>
+# Elias. Drugue
 
-###
+**Desenvolvedor back-end · Sistemas digitais e FPGA**  
+São Luís, MA · [LinkedIn](https://www.linkedin.com/in/eliascmendhes/) · [WhatsApp](https://wa.link/sihx3z)
 
-<h2 align="left">About me</h2>
+Desenvolvo APIs e ferramentas de automação com Python e JavaScript. No programa CI Digital da UEMA, trabalho com arquitetura de computadores e aceleração de redes neurais em FPGA.
 
-###
+No meu TCC, investigo como reduzir o custo computacional de uma rede neural sem comprometer a acurácia. Para verificar o circuito, comparo os resultados da simulação com os de uma implementação em software.
 
-<p align="left">✨ Creating bugs since 2018<br>📚 I'm currently learning Java</p>
+## Projetos em destaque
 
-###
+### [Radar TACHYON](https://github.com/eliascmendes/Radar-TACHYON)
 
-<h2 align="left">I code with</h2>
+Ferramenta de prospecção comercial que desenvolvemos na equipe TACHYON. O sistema avalia a presença digital de empresas e mostra quais critérios influenciaram a nota de cada uma. Pelo painel, a equipe acompanha os contatos desde a primeira abordagem até o fechamento.
 
-###
+**Tecnologias** · Python, FastAPI e SQLite
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
+### [ItaMind](https://github.com/eliascmendes/ItaMind)
 
-###
+Quanto descongelar para atender à demanda do dia sem desperdiçar alimentos? O ItaMind usa o histórico de vendas para estimar a demanda por produto. Fui responsável por parte do back-end e também contribuí para a análise dos dados.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-</div>
+**Tecnologias** · Node.js, Express, MongoDB e Swagger
 
-###
+### [Acelerador de redes neurais em FPGA](https://github.com/eliascmendes/acelerador-cnn-fpga)
 
-<h2 align="left">Aprendendo</h2>
+Desenvolvo um acelerador para a LeNet-5, uma rede que reconhece dígitos manuscritos. Implementei em SystemVerilog os blocos de cálculo, memória e controle das convoluções. Com a quantização de FP32 para INT8, a acurácia no conjunto de teste do MNIST passou de **99,06% para 99,05%**.
 
-###
+[Implementação em SystemVerilog](https://github.com/eliascmendes/acelerador-cnn-fpga/blob/main/rtl/conv_datapath.sv) · [Medições no processador ARM](https://github.com/eliascmendes/acelerador-cnn-fpga/blob/main/docs/medicao_tsw.md)
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-</div>
+### [LEAKMAP Edge](https://github.com/eliascmendes/leakmapedge)
 
-###
+Com a equipe TACHYON, desenvolvi um protótipo para o Hackathon do Complexo Portuário do Itaqui. O sistema estima onde ocorreu um vazamento em uma tubulação pela diferença de tempo entre a chegada de uma onda de pressão a dois sensores.
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/eliascmendhes/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://wa.link/sihx3z" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-  </a>
-</div>
+Reproduzimos **45 ensaios com sinais simulados** na placa DE10-Standard. Em todos eles, a FPGA registrou os mesmos instantes de chegada que o detector em software.
 
-###
+**Tecnologias** · FPGA Cyclone V, Python e PostgreSQL
+
+## Tecnologias que utilizo
+
+| Área | Linguagens e ferramentas |
+| --- | --- |
+| Back-end e APIs | Python, FastAPI, JavaScript, Node.js, Express, OpenAPI |
+| Bancos de dados | PostgreSQL, MySQL, SQLite, MongoDB |
+| Sistemas digitais | C, Verilog, SystemVerilog, Icarus Verilog, GTKWave |
+
+## Estudos e referências
+
+- [Arquitetura RISC-V](https://github.com/eliascmendes/SD212-Projeto-RISCV) — exemplos comentados em Verilog sobre banco de registradores, unidade de controle e conflitos de pipeline em um processador RV32I.
+- [Java](https://github.com/eliascmendes/curso-java) — exercícios da linguagem e [desafio de compras](https://github.com/eliascmendes/Curso-Java---Desafio-Compras).
+
+[Ver todos os repositórios](https://github.com/eliascmendes?tab=repositories)
