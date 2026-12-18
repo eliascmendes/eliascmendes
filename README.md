@@ -43,6 +43,18 @@ Reproduzimos **45 ensaios com sinais simulados** na placa DE10-Standard. Em todo
 | Bancos de dados | PostgreSQL, MySQL, SQLite, MongoDB |
 | Sistemas digitais | C, Verilog, SystemVerilog, Icarus Verilog, GTKWave |
 
+## Linguagens que mais uso ultimamente
+
+| Linguagem | Participação |
+| --- | --- |
+| Python | 44,7% |
+| Verilog | 27,9% |
+| SystemVerilog | 16,7% |
+| JavaScript | 8,8% |
+| C | 1,9% |
+
+Calculado sobre o código dos repositórios que atualizei nos últimos 12 meses (Radar TACHYON, LEAKMAP Edge, acelerador em FPGA e projeto RISC-V), com o mesmo peso para cada repositório. HTML, CSS e scripts de build e simulação não entram na conta.
+
 ## Estudos e referências
 
 - [Arquitetura RISC-V](https://github.com/eliascmendes/SD212-Projeto-RISCV) — exemplos comentados em Verilog sobre banco de registradores, unidade de controle e conflitos de pipeline em um processador RV32I.
