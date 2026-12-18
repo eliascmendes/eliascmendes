@@ -47,13 +47,16 @@ Reproduzimos **45 ensaios com sinais simulados** na placa DE10-Standard. Em todo
 
 | Linguagem | Participação |
 | --- | --- |
-| Python | 44,7% |
-| Verilog | 27,9% |
-| SystemVerilog | 16,7% |
-| JavaScript | 8,8% |
-| C | 1,9% |
+| TypeScript | 24,8% |
+| Python | 22,8% |
+| Verilog | 14,0% |
+| C++ | 12,5% |
+| Shell | 12,5% |
+| SystemVerilog | 7,9% |
+| JavaScript | 4,6% |
+| C | 0,9% |
 
-Calculado sobre o código dos repositórios que atualizei nos últimos 12 meses (Radar TACHYON, LEAKMAP Edge, acelerador em FPGA e projeto RISC-V), com o mesmo peso para cada repositório. HTML, CSS e scripts de build e simulação não entram na conta.
+Calculado sobre o código dos meus repositórios, públicos e privados, que tiveram atualização nos últimos 12 meses, com o mesmo peso para cada projeto. HTML, CSS e scripts de build e simulação não entram na conta.
 
 ## Estudos e referências
 
